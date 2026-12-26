@@ -2,76 +2,76 @@
 
 # Eduardo Albuquerque Maia
 
-**Infraestrutura Linux · DevOps · Sistemas & Automação (Python / Docker)**
+**Linux Infrastructure · DevOps · Systems & Automation (Python / Docker)**
 
-Juiz de Fora, MG — Brasil · Inglês Fluente
+Juiz de Fora, MG — Brazil · Fluent English
 
-[![English](https://img.shields.io/badge/Language-English-1F6FEB?style=for-the-badge)](./README.md)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-albuquerque-maia)
+[![Português](https://img.shields.io/badge/Idioma-Português_(BR)-009739?style=for-the-badge)](./README.pt-br.md)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-albuquerque-maia)
 
 </div>
 
 ---
 
 ```yaml
-# eduardo@cybersyn:~$ cat perfil.yml
-atuacao: "Técnico de Suporte de TI → Infraestrutura Linux / DevOps"
-experiencia: "5+ anos em troubleshooting de causa raiz, ERPs, bancos de dados e redes"
-foco:
-  - "Administração de servidores Linux, containers (Docker Compose) e CI/CD"
-  - "Automação operacional, ferramentas internas e pipelines ETL em Python"
-  - "Segurança de redes, VPN privada, DNS/proxy reverso e labs de Kubernetes"
-estudando_agora: "Kubernetes (LINUXtips) & Engenharia em Nuvem (AWS)"
+# eduardo@cybersyn:~$ cat profile.yml
+role: "IT Support & Infrastructure Technician → Linux Infrastructure / DevOps"
+experience: "5+ years in root-cause troubleshooting, ERP systems, databases, and networks"
+focus:
+  - "Linux server administration, containerization (Docker Compose), and CI/CD"
+  - "Process automation, internal tooling, and ETL pipelines in Python"
+  - "Network security, private VPNs, DNS/reverse proxy, and Kubernetes labs"
+currently_learning: "Kubernetes (LINUXtips) & Cloud Engineering (AWS)"
 ```
 
 ---
 
-## Stack Técnica Principal
+## Core Technical Stack
 
-| Área | Tecnologias & Práticas |
+| Domain | Technologies & Practices |
 | :--- | :--- |
-| **Linux & Infraestrutura** | ![Ubuntu](https://img.shields.io/badge/Ubuntu_Server-E95420?style=flat-square&logo=ubuntu&logoColor=white) ![Pop!_OS](https://img.shields.io/badge/Pop!__OS-48B9C7?style=flat-square&logo=popos&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![Proxmox](https://img.shields.io/badge/Proxmox_KVM-E57000?style=flat-square&logo=proxmox&logoColor=white) ![AWS](https://img.shields.io/badge/AWS_EC2_S3_Lambda-232F3E?style=flat-square&logo=amazonaws&logoColor=white) |
-| **Containers & CI/CD** | ![Docker](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git_SSH_Deploy_Keys-F05032?style=flat-square&logo=git&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes_(Em_formação)-326CE5?style=flat-square&logo=kubernetes&logoColor=white) |
-| **Redes & Segurança** | ![WireGuard](https://img.shields.io/badge/WireGuard_/_NetBird-88171A?style=flat-square&logo=wireguard&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx_Proxy_Manager-009639?style=flat-square&logo=nginx&logoColor=white) ![AdGuard](https://img.shields.io/badge/AdGuard_Home-68BC71?style=flat-square&logo=adguard&logoColor=white) ![OpenWrt](https://img.shields.io/badge/OpenWrt-00B5E2?style=flat-square&logo=openwrt&logoColor=white) |
-| **Automação & Dados** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
+| **Linux & Infrastructure** | ![Ubuntu](https://img.shields.io/badge/Ubuntu_Server-E95420?style=flat-square&logo=ubuntu&logoColor=white) ![Pop!_OS](https://img.shields.io/badge/Pop!__OS-48B9C7?style=flat-square&logo=popos&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![Proxmox](https://img.shields.io/badge/Proxmox_KVM-E57000?style=flat-square&logo=proxmox&logoColor=white) ![AWS](https://img.shields.io/badge/AWS_EC2_S3_Lambda-232F3E?style=flat-square&logo=amazonaws&logoColor=white) |
+| **Containers & CI/CD** | ![Docker](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git_SSH_Deploy_Keys-F05032?style=flat-square&logo=git&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes_(Learning)-326CE5?style=flat-square&logo=kubernetes&logoColor=white) |
+| **Networking & Security** | ![WireGuard](https://img.shields.io/badge/WireGuard_/_NetBird-88171A?style=flat-square&logo=wireguard&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx_Proxy_Manager-009639?style=flat-square&logo=nginx&logoColor=white) ![AdGuard](https://img.shields.io/badge/AdGuard_Home-68BC71?style=flat-square&logo=adguard&logoColor=white) ![OpenWrt](https://img.shields.io/badge/OpenWrt-00B5E2?style=flat-square&logo=openwrt&logoColor=white) |
+| **Automation & Data** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
 
 ---
 
-## Projetos & Arquiteturas em Destaque
+## Featured Architecture & Projects
 
-> Grande parte dos meus repositórios de infraestrutura e produção é **privada** por motivos de segurança. Abaixo estão as principais arquiteturas que projeto, implanto e mantenho.
+> Most of my infrastructure and production automation repositories are **private** for security and operational reasons. Below are the main architectures I design, deploy, and maintain.
 
-### 1. Cybersyn — Homelab Linux Bare-Metal `Repositório Privado`
-Servidor Ubuntu rodando 24/7 com **17+ serviços conteinerizados** sob recursos restritos (8 GB de RAM + GPU NVIDIA GeForce 940MX).
-- **Redes & Acesso:** VPN privada em malha (`NetBird` / WireGuard), proxy reverso com TLS (`Nginx Proxy Manager`), DNS local `.lab` com filtragem (`AdGuard Home`) e dashboard customizado (`Homer`).
-- **Segurança & Higiene de Infra:** Política de `.gitignore` em lista branca (zero `.env` ou bancos versionados), Deploy Keys SSH com menor privilégio por repositório (sem token OAuth global no servidor), ambiente `~/sandbox/` isolado para testes e bind mounts seletivos para containers de IA.
-- **Observabilidade & Documentação:** Logs em tempo real (`Dozzle`), limite de disco no `journald` e inventário automático em Python/Bash via `cron` sincronizado com Obsidian.
+### 1. Cybersyn — Bare-Metal Linux Homelab `Private Repo`
+24/7 Ubuntu Server running **17+ containerized services** under tight hardware constraints (8 GB RAM + NVIDIA GeForce 940MX GPU).
+- **Networking & Access:** Private mesh VPN (`NetBird` / WireGuard), reverse proxy with TLS (`Nginx Proxy Manager`), internal `.lab` DNS and filtering (`AdGuard Home`), and custom dashboard (`Homer`).
+- **Security & IaC Hygiene:** Whitelist `.gitignore` policy (zero `.env` or databases committed), least-privilege SSH Deploy Keys per repository (no global OAuth tokens on host), isolated sandbox environment (`~/sandbox/`) for testing, and selective bind mounts for AI containers.
+- **Observability & Docs:** Real-time container logs (`Dozzle`), `journald` disk capping, and an automated Python/Bash inventory script running via `cron` to sync server state to Obsidian.
 
-### 2. Catchau — Plataforma Automatizada de Vagas e Concursos `Repositório Privado`
-Aplicação **Python + FastAPI + SQLite (WAL)** com 17+ scrapers, avaliação em duas camadas via IA, interface web (PWA) e alertas segmentados (Telegram / SMTP).
-- **Esteira CI/CD (GitHub Actions):** Lint estático (`ruff`), auditoria de vulnerabilidades (`pip-audit`) e suíte de testes (`pytest`) a cada push.
-- **Deploy Automatizado Self-Hosted:** Entrega contínua direto no `cybersyn` via GitHub Actions Runner próprio com Deploy Key SSH somente leitura, backup automático pré-deploy do banco, rebuild do container e smoke test HTTP.
+### 2. Catchau — Automated Job & Exam Intelligence Platform `Private Repo`
+Full-stack **Python + FastAPI + SQLite (WAL)** aggregator with 17+ scrapers, two-tier LLM evaluation, PWA interface, and segmented alerts (Telegram / SMTP).
+- **CI/CD Pipeline (GitHub Actions):** Automated linting (`ruff`), vulnerability auditing (`pip-audit`), and test suite (`pytest`) on every push.
+- **Automated Self-Hosted Deployment:** Deploys directly to `cybersyn` via a self-hosted GitHub Actions Runner using a read-only SSH Deploy Key, automated pre-deploy database backups, container rebuild, and HTTP smoke tests.
 
-### 3. [Sales Intelligence Automator](https://github.com/am-eduardo/sales-intelligence-automator) `Repositório Público`
-Pipeline em Python (ETL e scraping) desenvolvido para extrair dados de CRM, higienizar registros e gerar planilhas estruturadas para inteligência comercial e follow-up de vendas.
+### 3. [Sales Intelligence Automator](https://github.com/am-eduardo/sales-intelligence-automator) `Public Repo`
+Python ETL and scraping automation built to extract CRM records, sanitize datasets, and generate structured spreadsheets for commercial intelligence and follow-up workflows.
 
-### 4. Laboratório de Virtualização & Kubernetes
-Ambiente virtualizado em **Proxmox / KVM** dedicado a estudos práticos de administração de clusters, orquestração de containers e práticas cloud-native.
+### 4. Virtualization & Kubernetes Lab
+Dedicated **Proxmox / KVM** lab environment provisioned for hands-on cluster administration, container orchestration, and cloud-native practice.
 
 ---
 
-## Formação & Comunidade
+## Education & Community
 
-- **Análise e Desenvolvimento de Sistemas (ADS)** — Centro Universitário Uniamérica / Descomplica *(2024–2026)*
-- **Descomplicando o Kubernetes** — LINUXtips *(+37h, em andamento)*
-- **AWS Academy Learner Lab** — Práticas de Computação em Nuvem *(EC2, S3, Lambda)*
-- **Microcredencial DevOps Strategist** *(2026)* · **DevOpsDays Juiz de Fora** *(2025)*
+- **B.S. in Systems Analysis and Development (ADS)** — Centro Universitário Uniamérica / Descomplica *(2024–2026)*
+- **Descomplicando o Kubernetes** — LINUXtips *(+37h, in progress)*
+- **AWS Academy Learner Lab** — Cloud Computing Practice *(EC2, S3, Lambda)*
+- **DevOps Strategist Microcredential** *(2026)* · **DevOpsDays Juiz de Fora** *(2025)*
 
 ---
 
 <div align="center">
 
-Aberto a oportunidades em **Infraestrutura Linux**, **DevOps** e **Análise de Sistemas**.  
-Vamos conversar pelo **[LinkedIn](https://www.linkedin.com/in/eduardo-albuquerque-maia)**.
+Open to **Linux Infrastructure**, **DevOps**, and **Systems Analyst** opportunities.  
+Feel free to reach out on **[LinkedIn](https://www.linkedin.com/in/eduardo-albuquerque-maia)**.
 
 </div>
